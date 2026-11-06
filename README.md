@@ -1,33 +1,28 @@
 # Spiros
 
-I build open-source tools, automation, and AI workflows.
+I build practical open-source tools, automation, and AI workflows.
 
 CV: [Markdown](./cv.md) · [PDF](./cv.pdf)
 
-Most of my projects are small, practical pieces of software: CLI tools, browser extensions, local dashboards, workflow scripts, and agent systems that solve a real problem instead of pretending to be magic.
-
-I like building things that are:
-
-- inspectable
-- versioned
-- composable
-- boring in the good way
+Most of my projects start with a problem I run into myself: keeping a few computers healthy, making devices work together, improving a daily workflow, or getting more out of software I already host. I like tools that show their work and survive real use.
 
 ## What I like working on
 
 - AI systems with visible logic and guardrails
-- Browser and desktop automation
-- Internal tools that save real time
-- Open-source infrastructure for agentic workflows
+- Linux fleet monitoring and maintenance
+- Android, desktop, and browser tools that remove friction
+- Self-hosted services and local-first software
 - Weirdly useful software
 
 ## Selected projects
 
-- [coinbase-perps-lab](https://github.com/spirosrap/coinbase-perps-lab) — Rust lab and local dashboard for inspecting Coinbase INTX perpetual positions
-- [CodexScreenshotBridge](https://github.com/spirosrap/CodexScreenshotBridge) — Swift menu-bar app that moves screenshots straight into a Codex workflow
-- [udacity-mentor-dashboard-extension](https://github.com/spirosrap/udacity-mentor-dashboard-extension) — browser tooling for mentor workflow improvements, including daily income tracking and queue auto-refresh
-- [zt-report](https://github.com/spirosrap/zt-report) — shell script for building ZeroTier member status reports from local and Central API data
-- [crypto-finance](https://github.com/spirosrap/crypto-finance) — Python tooling and experiments around trading systems, research, and automation
+- [Fleetlight for Linux](https://github.com/spirosrap/fleetlight-linux) — a native GTK dashboard for monitoring and maintaining Linux and macOS computers over SSH
+- [WatchBridge](https://github.com/spirosrap/watchbridge) — sends Android notifications directly to an Apple Watch through APNs, without a relay server
+- [Plex Open Web](https://github.com/spirosrap/plex-open-web) — a self-hosted browser UI for browsing and playing media from my Plex server
+- [PosoKanei Basket Demo](https://github.com/spirosrap/posokanei-basket-demo) — a live Greek supermarket basket planner built on PosoKanei catalogue data
+- [CodexScreenshotBridge](https://github.com/spirosrap/CodexScreenshotBridge) — a Swift menu-bar app that moves screenshots into a Codex workflow
+- [Udacity Mentor Dashboard Extension](https://github.com/spirosrap/udacity-mentor-dashboard-extension) — browser tools for mentor workflow improvements
+- [AI Research Assistant](https://github.com/spirosrap/ai-research-assistant-adk) — an agentic workflow experiment built with Google's Agent Development Kit
 
 ## Biases
 
@@ -38,8 +33,8 @@ I like building things that are:
 
 ## Stack
 
-`Python` `JavaScript` `Rust` `Swift` `Shell`
-`Linux` `Docker` `tmux` `CLI tools` `Browser extensions` `LLM workflows`
+`Python` `JavaScript` `Kotlin` `Rust` `Swift` `Shell`
+`Linux` `Android` `GTK4` `Docker` `SSH` `Browser extensions` `LLM workflows`
 
 Based in Thessaloniki, Greece.
 
