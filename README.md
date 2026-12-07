@@ -19,7 +19,7 @@ Most of my projects start with a problem I run into myself: keeping a few comput
 - [Fleetlight for Linux](https://github.com/spirosrap/fleetlight-linux) — a native GTK dashboard for monitoring and maintaining Linux and macOS computers over SSH
 - [WatchBridge](https://github.com/spirosrap/watchbridge) — sends Android notifications directly to an Apple Watch through APNs, without a relay server
 - [Plex Open Web](https://github.com/spirosrap/plex-open-web) — a self-hosted browser UI for browsing and playing media from my Plex server
-- [PosoKanei Basket Demo](https://github.com/spirosrap/posokanei-basket-demo) — a live Greek supermarket basket planner built on PosoKanei catalogue data
+- [PosoKanei Basket Demo](https://github.com/spirosrap/posokanei-basket-demo) — a Greek supermarket basket planner; its PosoKanei price catalogue was withdrawn in December 2026
 - [CodexScreenshotBridge](https://github.com/spirosrap/CodexScreenshotBridge) — a Swift menu-bar app that moves screenshots into a Codex workflow
 - [Udacity Mentor Dashboard Extension](https://github.com/spirosrap/udacity-mentor-dashboard-extension) — browser tools for mentor workflow improvements
 - [AI Research Assistant](https://github.com/spirosrap/ai-research-assistant-adk) — an agentic workflow experiment built with Google's Agent Development Kit
